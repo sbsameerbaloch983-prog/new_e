@@ -9,7 +9,8 @@ import {
   MoreVertical,
   Star,
   CheckCircle2,
-  Clock
+  Clock,
+  Package
 } from 'lucide-react';
 import { cn, formatCurrency } from '@/lib/utils';
 
